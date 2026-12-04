@@ -1,0 +1,26 @@
+name: Link check
+
+# 每周一北京时间 09:00 检查 cgptplus.com 关键地址是否正常返回
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 1 * * 1"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check key URLs
+        run: |
+          set -e
+          for url in \
+            "https://cgptplus.com/" \
+            "https://cgptplus.com/llms.txt" \
+            "https://cgptplus.com/sitemap.xml" \
+            "https://cgptplus.com/blog/chatgpt-plus-vs-pro" \
+            "https://cgptplus.com/og-image.png"
+          do
+            code=$(curl -s -o /dev/null -w "%{http_code}" -L "$url")
+            echo "$code $url"
+            test "$code" = "200"
+          done
