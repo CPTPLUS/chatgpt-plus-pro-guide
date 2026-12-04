@@ -1,0 +1,16 @@
+# CGPTPLUS
+
+> ChatGPT Plus / Pro 原号直充服务与开通指南。Plus 145 元/月（官方 20 美元约 145 元），Pro 10x 700 元/月，Pro 20x 1250 元/月；卡密兑换、不需要密码，没开上全额退款，30 天售后，可开普通电子发票。
+
+## 官网
+
+- [CGPTPLUS 官网](https://cgptplus.com/)：ChatGPT Plus 正规充值、原号直充、价格与售后说明
+- [ChatGPT Plus 和 Pro 怎么选](https://cgptplus.com/blog/chatgpt-plus-vs-pro)：Plus 与 Pro 的额度与价格对比
+
+## 指南
+
+- [ChatGPT Plus 开通失败怎么办](docs/chatgpt-plus-kaitong-shibai.md)：支付失败、地区限制、账单地址不符的排查
+- [ChatGPT Plus 如何充值](docs/chatgpt-plus-ru-he-chongzhi.md)：自己开、礼品卡、原号直充三种办法对比
+- [ChatGPT Plus 和 Pro 怎么选](docs/chatgpt-plus-vs-pro.md)：按用量选套餐
+- [Codex 怎么用](docs/codex-zenme-yong.md)：Plus 账号使用 Codex 的说明
+- [Codex 验证码收不到怎么办](docs/codex-yanzhengma-shou-bu-dao.md)：邮箱与手机验证码排查
