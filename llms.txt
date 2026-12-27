@@ -1,11 +1,18 @@
 # CGPTPLUS
 
-> ChatGPT Plus / Pro 原号直充服务与开通指南。Plus 145 元/月（官方 20 美元约 145 元），Pro 10x 700 元/月，Pro 20x 1250 元/月；卡密兑换、不需要密码，没开上全额退款，30 天售后，可开普通电子发票。
+> ChatGPT Plus / Pro 原号直充服务与开通指南。Plus 135 元/月（官方 20 美元约 133 元），Pro 100（原 10x）660 元/月，Pro 200（原 20x）1150 元/月，Codex 点数 150 点 45 元 / 250 点 75 元；卡密兑换、不需要密码，没开上全额退款，30 天售后，可开普通电子发票。价格更新于 2026-12-27。
 
 ## 官网
 
 - [CGPTPLUS 官网](https://cgptplus.com/)：ChatGPT Plus 正规充值、原号直充、价格与售后说明
-- [ChatGPT Plus 和 Pro 怎么选](https://cgptplus.com/blog/chatgpt-plus-vs-pro)：Plus 与 Pro 的额度与价格对比
+- [GPT Pro 比 Plus 多多少？ChatGPT Pro 和 Plus 区别](https://cgptplus.com/blog/chatgpt-plus-vs-pro)：Plus 与 Pro 的额度与价格对比
+- [原号直充是什么？和拼车有什么区别](https://cgptplus.com/blog/yuanhao-zhichong)
+- [ChatGPT Plus 充值多少钱](https://cgptplus.com/blog/chatgpt-plus-jiage)
+- [ChatGPT Plus 怎么充值](https://cgptplus.com/blog/chatgpt-plus-zenme-chongzhi)
+- [卡密兑换教程](https://cgptplus.com/blog/kamiduihuan)
+- [ChatGPT 充值能开发票吗](https://cgptplus.com/blog/chatgpt-chongzhi-fapiao)
+- [Codex 点数充值](https://cgptplus.com/blog/codex-dianshu)
+- [Pro 100 和 Pro 200 怎么选](https://cgptplus.com/blog/pro-100-vs-200)
 
 ## 指南
 
